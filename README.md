@@ -50,3 +50,4 @@ lib/
 # acslentepetermemory
 # acslentepetermemory
 # acslentepetermemory
+# memory
